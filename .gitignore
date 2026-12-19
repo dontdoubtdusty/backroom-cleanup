@@ -1,0 +1,7 @@
+*.tmp
+node_modules/
+# Notes for Claude and the old local checklist stay on this PC
+CLAUDE.md
+claude/
+Board.bat
+checklist.html
