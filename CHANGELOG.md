@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 (2026-12-20)
+- Big Tidy Home is violet now, its own color in the Big apps rainbow: logo, wordmark, buttons, background and the home screen icon.
+- Ticked boxes are graphite, the same "done" color in every Big app.
+
 ## 0.3.0 (2026-12-20)
 - Big Boxy Cleanup is now Big Tidy Home, and it stays: no more deleting it when the back room is done.
 - Room switcher at the top: Back room and Bedroom, each with its own piece a day and its own list.
