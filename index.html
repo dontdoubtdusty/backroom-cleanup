@@ -3,14 +3,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>/* iPhone and iPad zoom the page in when you tap a box whose text is under 16px, and stay zoomed. maximum-scale stops that; iOS still lets you pinch to zoom. Other phones are left alone, since there it would block pinch zoom. */if(/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1))document.querySelector('meta[name=viewport]').content+=', maximum-scale=1'</script>
 <meta name="color-scheme" content="light dark">
-<title>Big Boxy</title>
+<title>Big Tidy</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#f1faf8" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d1a1a" media="(prefers-color-scheme: dark)">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Big Boxy"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Big Tidy"><meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -65,6 +65,8 @@ ul.rules{margin:0 0 6px;padding-left:20px}ul.rules li{margin:5px 0}
 .db{display:flex;gap:10px;align-items:center;border:1px solid var(--bd);border-radius:16px;padding:6px 6px 6px 12px;margin:8px 0}
 .db>div{flex:1;min-width:0}.db b{display:block}.db.due{border-color:var(--wn)}.db.due b{color:var(--wn)}
 .db button{flex:none}
+.rooms{margin:0}.rooms button{font-size:15px}
+.rs-all{color:var(--pc);font-weight:800}
 
 /* ===== Inputs & buttons ===== */
 input[type=checkbox]{-webkit-appearance:none;appearance:none;width:26px;height:26px;flex:none;margin:0;border:2px solid color-mix(in srgb,var(--mu) 45%,transparent);border-radius:8px;background:var(--card);display:inline-grid;place-content:center;cursor:pointer;transition:background var(--fast),border-color var(--fast)}
@@ -97,7 +99,7 @@ button.bd{border:1px solid var(--bd);color:var(--tx)}
 
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style></head>
-<body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0f766e"/><circle cx="16" cy="16" r="12.2" fill="#d5f5f0"/><circle cx="16" cy="16" r="10.6" fill="#2cc5b4"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#d5f5f0" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#d5f5f0"/></svg><span><span class="jz">Big Boxy</span> Cleanup <span class="ver">v0.2.1</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header>
+<body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#0f766e"/><circle cx="16" cy="16" r="12.2" fill="#d5f5f0"/><circle cx="16" cy="16" r="10.6" fill="#2cc5b4"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#d5f5f0" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#d5f5f0"/></svg><span><span class="jz">Big Tidy</span> Home <span class="ver">v0.3.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header>
 <main id="app"></main><div id="toast" role="status" aria-live="polite"></div>
 <script src="guard.js"></script>
 <script src="feedback.js"></script>
@@ -177,7 +179,53 @@ const GROUPS=[
   ['setup-after','Take an after photo from the doorway'],
   ['setup-tell','Tell Claude the room is done']]},
 ];
-const PIECES=GROUPS.flatMap(g=>g.p.map(([id,t,h])=>({id,t,h:h||'',g:g.t})));
+// The bedroom: a room lived in every day, so its pieces clear what is there now and the nightly reset keeps it that way.
+// Ids start with bed- so they never clash with the back room's.
+const BED_GROUPS=[
+ {t:'Bed and floor',p:[
+  ['bed-hooks','Put up 2 or 3 hooks for worn-once clothes, and one for bags and belts','Inside the closet or on its door. Worn once and not dirty goes on a hook; wear it again within 48 hours or it goes to the hamper.'],
+  ['bed-pile-clothes','Bed pile: the clothes','Dirty to the hamper, worn once to the hooks, clean put away.'],
+  ['bed-pile-blankets','Bed pile: the blankets','One throw stays on the bed; fold or store the rest.'],
+  ['bed-floor-closet','Floor by the closet: clothes, belts and shoes'],
+  ['bed-floor-door','Floor by the door: bags and cords; the laundry basket goes to its spot by the closet']]},
+ {t:'Surfaces',p:[
+  ['bed-night-top','Nightstand top: down to the lamp, charger, tissues and one book','Papers and receipts go to the desk inbox.'],
+  ['bed-night-drawers','Nightstand drawers'],
+  ['bed-chest-top','Chest top: one tray, one lidded box for the little bottles, and 3 things you like','Empty or old bottles go.'],
+  ['bed-desk-top','Desk top: one inbox tray; papers and sticky notes go in it, bottles go out'],
+  ['bed-cords','Cords under the desk and behind the chest','Power strip off the carpet and out from under the furniture; cords tied in bundles.']]},
+ {t:'Chest drawers',p:[1,2,3,4,5].map(n=>['bed-drawer-'+n,'Chest drawer '+n,'What you wear stays. Worn out, stained or doesn’t fit now goes. “Might fit later” goes in a doubt box.'])},
+ {t:'Closet',p:[
+  ['bed-closet-hangers','Turn every hanger backwards','After you wear something, hang it back the normal way. On 2027-06-20, what is still backwards is a donate candidate.'],
+  ['bed-closet-rod','Closet rod: worn out, stained or doesn’t fit now goes','Everything fits on the rod with a little space.'],
+  ['bed-closet-shelf-1','Closet shelf: the first box'],
+  ['bed-closet-shelf-2','Closet shelf: the rest of the boxes'],
+  ['bed-closet-floor','Closet floor']]},
+];
+
+// The nightly reset: a few minutes before getting into bed, in this order. The bed comes first, since it has to be clear to sleep.
+const RESET=[
+ ['rs-bed','Bed: everything off it','Dirty to the hamper, worn once to the hooks, clean put away. Blankets folded at the foot.'],
+ ['rs-floor','Floor: the same three answers for clothes','Bags and belts on their hook. Only the hamper and the trash can stay on the floor.'],
+ ['rs-tops','Surfaces back to their limits','Pocket things in the tray, papers in the inbox, trash in the can.'],
+ ['rs-out','Cups, bottles and wrappers out of the room'],
+ ['rs-charge','Phone on its charger']];
+
+// Homes and limits: each daily thing has one named home and each surface a limit, so "tidy" means something exact
+const HOMES=[
+ ['Bed','Bedding and one throw. Nothing else.'],
+ ['Hooks','Worn-once clothes. Wear again within 48 hours, or the hamper.'],
+ ['Hamper','Dirty clothes, by the closet. Laundry is put away the day it is washed.'],
+ ['Nightstand','Lamp, charger, tissues, one book. 4 things.'],
+ ['Chest top','One tray, one lidded box, 3 things you like.'],
+ ['Desk','One inbox tray, emptied on Saturday.'],
+ ['Floor','Hamper, trash can and the chair. That is all.'],
+ ['Closet','What fits on the rod with a little space. One in, one out.']];
+
+// The rooms, switched at the top. dk is where each room keeps its days of work, so each room has its own piece a day.
+const ROOMS=[{id:'back',n:'Back room',G:GROUPS,dk:'day'},{id:'bed',n:'Bedroom',G:BED_GROUPS,dk:'bday'}]
+ .map(r=>({...r,P:r.G.flatMap(g=>g.p.map(([id,t,h])=>({id,t,h:h||'',g:g.t})))}));
+const PIECES=ROOMS.flatMap(r=>r.P);
 
 // The pre-decided rules (decided with the owner on 2026-12-19), so a decision is already made before you pick a thing up
 const RULES=[
@@ -190,26 +238,34 @@ const RULES=[
 // =====================================================================
 // 2. DATA
 // Everything lives in one object, saved to localStorage under LS.
-// S = {v, done:{pieceId:date}, day:{date:'piece'|'time'}, runs:{date:1}, boxes:[{id,d,st,at}], tm, nx, set}
-//   done:  pieces finished, with the day they were ticked
-//   day:   days a piece of work happened: a piece finished, or the 5 minutes ran out (both count)
+// S = {v, done:{pieceId:date}, day:{date:'piece'|'time'}, bday:{...}, runs:{date:1}, boxes:[{id,d,st,at}], tm, tmr, rs, nx, set}
+//   done:  pieces finished in any room, with the day they were ticked
+//   day:   back room days a piece of work happened: a piece finished, or the 5 minutes ran out (both count)
+//   bday:  the same for the bedroom (data version 1)
 //   runs:  Saturdays the out run was done
 //   boxes: doubt boxes; d is the day it was sealed, st '' while waiting, 'opened' or 'donated' once dealt with
-//   tm:    when the running 5-minute timer ends (ms), or 0
+//   tm:    when the running 5-minute timer ends (ms), or 0; tmr is the room it runs for
+//   rs:    tonight's reset, {d: the night, t:{itemId:1}}; a new night starts empty (data version 1)
 //   nx:    the next piece and the count, kept for the Big Juicy Suite's Home card
+//   set.room: the room on screen
 // =====================================================================
 const LS='boxy-v1';                        // localStorage key (don't change: it holds your progress)
-const MIGRATIONS=[];                       // add a function here when the data shape changes; its index+1 is the version
+// add a function here when the data shape changes; its index+1 is the version
+const MIGRATIONS=[
+ S=>{S.bday=S.bday||{};S.rs=S.rs||{d:'',t:{}};S.tmr=S.tmr||'back'}  // 1: the bedroom (Big Tidy Home 0.3.0)
+];
 const PIECE_MS=5*60e3, DOUBT_DAYS=90, DAY_MS=864e5;
 let S=null, VIEW='home', MORE=0, UNDO=null, TT=0, SVFAIL=0, DAY='', TICK=0;
 
-const seed=()=>({v:MIGRATIONS.length,done:{},day:{},runs:{},boxes:[],tm:0,set:{theme:'system',since:Date.now()}});
+const seed=()=>({v:MIGRATIONS.length,done:{},day:{},bday:{},runs:{},boxes:[],tm:0,tmr:'back',rs:{d:'',t:{}},set:{theme:'system',since:Date.now(),room:'back'}});
 // Fills in anything missing, so an older or half-written save still opens
 function migrate(){if(!S||typeof S!='object')S=seed();
- for(const k of['done','day','runs'])if(!S[k]||typeof S[k]!='object'||Array.isArray(S[k]))S[k]={};
+ for(let v=S.v||0;v<MIGRATIONS.length;v++)MIGRATIONS[v](S);S.v=MIGRATIONS.length;
+ for(const k of['done','day','bday','runs'])if(!S[k]||typeof S[k]!='object'||Array.isArray(S[k]))S[k]={};
  if(!Array.isArray(S.boxes))S.boxes=[];if(!S.set||typeof S.set!='object')S.set={};
- if(!S.set.theme)S.set.theme='system';if(!S.set.since)S.set.since=Date.now();S.tm=+S.tm||0;
- for(let v=S.v||0;v<MIGRATIONS.length;v++)MIGRATIONS[v](S);S.v=MIGRATIONS.length}
+ if(!S.rs||typeof S.rs!='object'||!S.rs.t||typeof S.rs.t!='object')S.rs={d:'',t:{}};
+ if(!ROOMS.some(r=>r.id==S.set.room))S.set.room='back';if(!ROOMS.some(r=>r.id==S.tmr))S.tmr='back';
+ if(!S.set.theme)S.set.theme='system';if(!S.set.since)S.set.since=Date.now();S.tm=+S.tm||0}
 // A save that can't be read is copied to <key>-unreadable before the app starts fresh, so the next save can't wipe it out
 function keepUnreadable(k){try{const t=localStorage.getItem(k);if(t!=null)localStorage.setItem(k+'-unreadable',t)}catch(e){}}
 function load(){try{S=JSON.parse(localStorage.getItem(LS))}catch(e){keepUnreadable(LS)}const was=JSON.stringify(S);migrate();if(was!='null'&&was!=JSON.stringify(S))save()}
@@ -227,38 +283,46 @@ const tdy=()=>iso(new Date());
 const parse=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const addDays=(s,n)=>{const d=parse(s);d.setDate(d.getDate()+n);return iso(d)};
 const fd=s=>parse(s).toLocaleDateString([],{weekday:'short',month:'short',day:'numeric'});
-const doneCount=()=>PIECES.filter(p=>S.done[p.id]).length;
-const nextPiece=()=>PIECES.find(p=>!S.done[p.id])||null;
+// The room on screen, and its pieces done and next
+const ROOM=()=>ROOMS.find(r=>r.id==S.set.room)||ROOMS[0];
+const doneCount=(r=ROOM())=>r.P.filter(p=>S.done[p.id]).length;
+const nextPiece=(r=ROOM())=>r.P.find(p=>!S.done[p.id])||null;
+// The night the reset belongs to: until 4am it is still last night
+const night=()=>iso(new Date(Date.now()-4*36e5));
+const rsTicks=()=>S.rs.d==night()?S.rs.t:{};
+const rsDone=()=>RESET.every(([id])=>rsTicks()[id]);
 // The next Saturday on or after today
 const satOf=()=>{const d=new Date();d.setDate(d.getDate()+(6-d.getDay()+7)%7);return iso(d)};
 const isSat=()=>new Date().getDay()==6;
 const doubtDue=b=>addDays(b.d,DOUBT_DAYS);
 const openBoxes=()=>S.boxes.filter(b=>!b.st);
-// What the Suite's Home card shows: the next piece, how far along, and whether today is done
-const nxOf=()=>{const p=nextPiece();return {t:p?p.t:'',g:p?p.g:'',n:doneCount(),of:PIECES.length,due:openBoxes().filter(b=>doubtDue(b)<=tdy()).length}};
+// What the Suite's Home card shows: the next piece of the first room not finished (back room first), how far along that
+// room is, doubt boxes due, and whether tonight's reset is done (rs)
+const nxOf=()=>{const r=ROOMS.find(x=>nextPiece(x))||ROOMS[ROOMS.length-1],p=nextPiece(r);
+ return {t:p?p.t:'',g:p?p.g:'',r:r.n,n:doneCount(r),of:r.P.length,due:openBoxes().filter(b=>doubtDue(b)<=tdy()).length,rs:rsDone()?1:0}};
 
 function toast(msg,undo){window.Feedback&&Feedback.fromToast(msg);const el=document.getElementById('toast');
  el.innerHTML=`<span>${esc(msg)}</span>${undo?'<button data-a="undo">Undo</button>':''}`;UNDO=undo||null;el.classList.add('on');
  clearTimeout(TT);TT=setTimeout(()=>{el.classList.remove('on');UNDO=null},5000)}
 
 // Backup reminder: once a week since the last backup (or "Later"), counting from first use
-const needBk=()=>doneCount()&&Date.now()-Math.max(num(S.set.lastBk),num(S.set.bkSnooze),num(S.set.since))>7*DAY_MS;
+const needBk=()=>Object.keys(S.done).length&&Date.now()-Math.max(num(S.set.lastBk),num(S.set.bkSnooze),num(S.set.since))>7*DAY_MS;
 const markBk=()=>{S.set.lastBk=Date.now();save();R()};
 
 // =====================================================================
 // 4. VIEWS
 // =====================================================================
 // Today's piece on top: the piece and its 5-minute timer, or "done for today" once a piece or the 5 minutes happened
-function vToday(){const p=nextPiece(),t=tdy();
+function vToday(){const r=ROOM(),p=nextPiece(r),t=tdy(),tm=S.tmr==r.id?S.tm:0;
  const run=isSat()?(S.runs[t]?'Out run done today.':''):'Out run: '+fd(satOf())+'.';
- if(!p)return `<div class="card today"><span class="sec">All done</span><div class="pt">Every piece is done</div><p class="hint">Take the after photo, then tell Claude the room is done.</p></div>`;
- if(S.day[t]&&!MORE)return `<div class="card today"><span class="sec">Today</span><div class="pt">Done for today</div><p class="hint">Next time: ${esc(p.t)}</p><button class="g" data-a="more">One more piece</button>${run?`<p class="foot">${run}</p>`:''}</div>`;
- const left=S.tm?S.tm-Date.now():0;
- const clock=!S.tm?`<button data-a="start" style="width:100%">Start 5 minutes</button>`
+ if(!p)return `<div class="card today"><span class="sec">All done · ${esc(r.n)}</span><div class="pt">Every piece is done</div><p class="hint">${r.id=='back'?'Take the after photo, then tell Claude the room is done.':'Keep the nightly reset going; that keeps it this way.'}</p></div>`;
+ if(S[r.dk][t]&&!MORE&&!tm)return `<div class="card today"><span class="sec">Today · ${esc(r.n)}</span><div class="pt">Done for today</div><p class="hint">Next time: ${esc(p.t)}</p><button class="g" data-a="more">One more piece</button>${run?`<p class="foot">${run}</p>`:''}</div>`;
+ const left=tm?tm-Date.now():0;
+ const clock=!tm?`<button data-a="start" style="width:100%">Start 5 minutes</button>`
   :left>0?`<div class="clock" id="clock" aria-live="off">${mmss(left)}</div>`
   :`<div class="clock up">Time’s up. Stopping now counts.</div>`;
  return `<div class="card today"><span class="sec">Today’s piece · ${esc(p.g)}</span><div class="pt">${esc(p.t)}</div>${p.h?`<p class="hint">${esc(p.h)}</p>`:''}
- ${clock}<div class="col" style="margin-top:10px"><button data-a="finish">Finished this piece</button>${S.tm?`<button class="g" data-a="stopDay">Stop for today (it counts)</button>`:''}</div>
+ ${clock}<div class="col" style="margin-top:10px"><button data-a="finish">Finished this piece</button>${tm?`<button class="g" data-a="stopDay">Stop for today (it counts)</button>`:''}</div>
  <p class="foot">Stuck on a thing for 10 seconds? Doubt box.${run?' '+run:''}</p></div>`}
 const mmss=ms=>{const s=Math.max(0,Math.ceil(ms/1000));return Math.floor(s/60)+':'+p2(s%60)};
 
@@ -280,14 +344,29 @@ function vRules(){
  <ul class="rules"><li>Touch each thing once.</li><li>No answer in 10 seconds: doubt box.</li><li>Donate and e-waste bags wait at the out spot for Saturday’s out run.</li><li>Sell items get 2 weeks; unsold ones are donated.</li></ul>
  ${RULES.map(([h,l])=>`<span class="sec" style="margin-top:10px">${h}</span><ul class="rules">${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`).join('')}</details></div>`}
 
-// Every piece, grouped, with a progress bar. Finished groups fold up; ticking here does not count as today's piece.
-function vList(){const n=doneCount(),of=PIECES.length,nx=nextPiece();
- return `<div class="card"><h2>All pieces</h2><div class="bar" role="progressbar" aria-label="Pieces done" aria-valuenow="${n}" aria-valuemin="0" aria-valuemax="${of}"><i style="width:${Math.round(n/of*100)}%"></i></div><p class="mu">${n} of ${of} pieces done</p>
- ${GROUPS.map(g=>{const d=g.p.filter(x=>S.done[x[0]]).length,all=d==g.p.length;
+// The room switcher: the back room and the bedroom, one on screen at a time
+function vRooms(){return `<div class="seg rooms" role="group" aria-label="Room">${ROOMS.map(r=>`<button class="${ROOM().id==r.id?'on':''}" data-a="room" data-v="${r.id}" aria-pressed="${ROOM().id==r.id}">${esc(r.n)}</button>`).join('')}</div>`}
+
+// Tonight's reset (bedroom): a short list to check against before bed; the ticks clear themselves the next night
+function vReset(){const T=rsTicks(),all=rsDone();
+ return `<div class="card"><h2>Tonight’s reset</h2>${all?'<p class="rs-all">Reset done. Sleep well.</p>':'<p class="mu">A few minutes before getting into bed. Stopping counts; a missed night is not caught up.</p>'}
+ ${RESET.map(([id,t,h])=>`<label class="pc"><input type="checkbox" data-c="rs" data-id="${id}"${T[id]?' checked':''}><span>${esc(t)}${h?`<br><span class="mu">${esc(h)}</span>`:''}</span></label>`).join('')}
+ <p class="mu" style="margin:8px 0 0">Morning: make the bed. A made bed is hard to pile clothes on.</p></div>`}
+
+// Homes and limits (bedroom), folded away until needed
+function vHomes(){
+ return `<div class="card"><details><summary>Homes and limits</summary>
+ <div class="boxes">${HOMES.map(([h,x])=>`<div><b>${esc(h)}</b>${esc(x)}</div>`).join('')}</div>
+ <ul class="rules"><li>A pile that keeps coming back is a storage problem: give that thing a home.</li><li>Each thing gets one answer in 10 seconds: Keep, Relocate, Donate or Trash. Stuck: doubt box.</li><li>Clothes worn out, stained or that don’t fit now go. One in, one out once the closet fits.</li><li>Hangers turned backwards: on 2027-06-20, what is still backwards is a donate candidate.</li><li>Laundry day: washed, folded and put away the same day.</li></ul></details></div>`}
+
+// Every piece of the room on screen, grouped, with a progress bar. Finished groups fold up; ticking here does not count as today's piece.
+function vList(){const r=ROOM(),n=doneCount(r),of=r.P.length,nx=nextPiece(r);
+ return `<div class="card"><h2>All pieces · ${esc(r.n)}</h2><div class="bar" role="progressbar" aria-label="Pieces done" aria-valuenow="${n}" aria-valuemin="0" aria-valuemax="${of}"><i style="width:${Math.round(n/of*100)}%"></i></div><p class="mu">${n} of ${of} pieces done</p>
+ ${r.G.map(g=>{const d=g.p.filter(x=>S.done[x[0]]).length,all=d==g.p.length;
   return `<details${all?'':' open'}><summary>${esc(g.t)}<span class="n">${d} of ${g.p.length}</span></summary>${g.p.map(([id,t])=>`<label class="pc${nx&&nx.id==id?' nx':''}"><input type="checkbox" data-c="tick" data-id="${id}"${S.done[id]?' checked':''}><span>${esc(t)}</span></label>`).join('')}</details>`}).join('')}</div>`}
 
 function vHome(){const nag=needBk()?`<div class="card warn"><h3>Back up your progress?</h3><p class="mu">It’s saved in this browser, and some browsers clear site data after a while.</p><div class="row"><button data-a="gear">Back up</button><button class="g bd" data-a="bkLater">Later</button></div></div>`:'';
- return vToday()+vRun()+vDoubt()+vRules()+vList()+nag}
+ return ROOM().id=='bed'?vRooms()+vReset()+vToday()+vRun()+vDoubt()+vHomes()+vList()+nag:vRooms()+vToday()+vRun()+vDoubt()+vRules()+vList()+nag}
 
 function vMore(){
  return `<div class="card"><h2>Settings</h2><div class="sec">Appearance</div><div class="seg">${[['system','Auto'],['daynight','Day/Night'],['light','Light'],['dark','Dark']].map(([v,l])=>`<button class="${S.set.theme==v?'on':''}" data-a="theme" data-v="${v}">${l}</button>`).join('')}</div>${window.Feedback?Feedback.view(''):''}</div>
@@ -298,7 +377,7 @@ function vMore(){
  <div class="row"><button data-a="share">Share backup</button><button data-a="export">Download backup</button></div>
  <div class="row" style="margin-top:8px"><button data-a="pickFile">Import backup file</button><input type="file" id="bkf" accept=".json,application/json" style="display:none" data-c="importFile" aria-label="Backup file"></div>
  <div class="row" style="justify-content:center;margin-top:8px"><button class="x" style="flex:none" data-a="reset">Erase all data</button></div></div>
- <button class="g bd" data-a="gear">Back to the cleanup</button>`}
+ <button class="g bd" data-a="gear">Back to the rooms</button>`}
 
 // Draws the whole screen; open folds in the list are kept as they were
 function R(){const de=document.documentElement;de.dataset.theme=themeOf(S.set.theme||'system');dnTimer();DAY=tdy();
@@ -312,23 +391,26 @@ const isNight=()=>{const h=new Date().getHours();return h>=18||h<6};
 const themeOf=th=>th=='system'?(DARK.matches?'dark':'light'):th=='daynight'?(isNight()?'dark':'light'):th;
 let DNT=0;function dnTimer(){clearTimeout(DNT);if(S.set.theme!='daynight')return;const n=new Date(),t=new Date(n),h=n.getHours();t.setHours(h<6?6:h<18?18:30,0,1,0);DNT=setTimeout(R,t-n)}
 // The 5-minute clock: ticks once a second while running; at zero the phone buzzes and the card says time's up
-function clockTimer(){clearInterval(TICK);if(!S.tm||VIEW!='home')return;
+function clockTimer(){clearInterval(TICK);if(!S.tm||S.tmr!=ROOM().id||VIEW!='home')return;
  TICK=setInterval(()=>{const el=document.getElementById('clock'),left=S.tm-Date.now();
   if(left<=0){clearInterval(TICK);window.Feedback&&Feedback.hap('success');R()}else if(el)el.textContent=mmss(left)},1000)}
 
 // =====================================================================
 // 5. ACTIONS
 // =====================================================================
-// Marks today as a cleanup day; 'piece' when a piece was finished, 'time' when the 5 minutes ran out first
-function markDay(k){const t=tdy();if(S.day[t]!='piece')S.day[t]=k}
+// Marks today as a work day for the room on screen; 'piece' when a piece was finished, 'time' when the 5 minutes ran out first
+function markDay(k){const t=tdy(),D=S[ROOM().dk];if(D[t]!='piece')D[t]=k}
+// Stops the timer if it belongs to the room on screen
+const stopTm=()=>{if(S.tmr==ROOM().id)S.tm=0};
 const A={
  gear:()=>{VIEW=VIEW=='more'?'home':'more';R();scrollTo(0,0)},
- start:()=>{S.tm=Date.now()+PIECE_MS;save();R()},
- finish:()=>{const p=nextPiece();if(!p)return;const was={day:S.day[tdy()],tm:S.tm,more:MORE};
-  S.done[p.id]=tdy();markDay('piece');S.tm=0;MORE=0;save();R();window.Feedback&&Feedback.hap('success');
-  toast('Done: '+p.t,()=>{delete S.done[p.id];if(was.day)S.day[tdy()]=was.day;else delete S.day[tdy()];S.tm=was.tm;MORE=was.more;save();R()})},
- stopDay:()=>{const was={day:S.day[tdy()],tm:S.tm};markDay('time');S.tm=0;MORE=0;save();R();
-  toast('That counts. Same piece next time.',()=>{if(was.day)S.day[tdy()]=was.day;else delete S.day[tdy()];S.tm=was.tm;save();R()})},
+ room:d=>{if(S.set.room==d.v)return;S.set.room=d.v;MORE=0;save();document.getElementById('app').innerHTML='';R()},
+ start:()=>{S.tm=Date.now()+PIECE_MS;S.tmr=ROOM().id;save();R()},
+ finish:()=>{const p=nextPiece();if(!p)return;const D=S[ROOM().dk],was={day:D[tdy()],tm:S.tm,tmr:S.tmr,more:MORE};
+  S.done[p.id]=tdy();markDay('piece');stopTm();MORE=0;save();R();window.Feedback&&Feedback.hap('success');
+  toast('Done: '+p.t,()=>{delete S.done[p.id];if(was.day)D[tdy()]=was.day;else delete D[tdy()];S.tm=was.tm;S.tmr=was.tmr;MORE=was.more;save();R()})},
+ stopDay:()=>{const D=S[ROOM().dk],was={day:D[tdy()],tm:S.tm,tmr:S.tmr};markDay('time');stopTm();MORE=0;save();R();
+  toast('That counts. Same piece next time.',()=>{if(was.day)D[tdy()]=was.day;else delete D[tdy()];S.tm=was.tm;S.tmr=was.tmr;save();R()})},
  more:()=>{MORE=1;R()},
  run:()=>{const t=tdy();S.runs[t]=1;save();R();toast('Out run done',()=>{delete S.runs[t];save();R()})},
  boxSeal:()=>{const b={id:uid(),d:tdy(),st:'',at:Date.now()};S.boxes.push(b);save();R();toast('Doubt box sealed. Write today’s date on it.',()=>{S.boxes=S.boxes.filter(x=>x!==b);save();R()})},
@@ -344,10 +426,13 @@ const A={
 function boxSet(id,st,msg){const b=S.boxes.find(x=>x.id==id);if(!b)return;b.st=st;b.at=Date.now();save();R();toast(msg,()=>{b.st='';b.at=Date.now();save();R()})}
 // Ticking or unticking a piece in the full list
 function tick(el){const id=el.dataset.id;if(el.checked)S.done[id]=tdy();else delete S.done[id];save();R()}
+// Ticking an item of tonight's reset; a new night starts the list empty
+function rsTick(el){const n=night();if(S.rs.d!=n)S.rs={d:n,t:{}};const id=el.dataset.id;if(el.checked)S.rs.t[id]=1;else delete S.rs.t[id];
+ const all=rsDone();save();R();if(el.checked&&all){window.Feedback&&Feedback.hap('success');toast('Reset done. Sleep well.')}}
 
-function bkFile(){const n=new Date(),d=iso(n),t=p2(n.getHours())+'-'+p2(n.getMinutes());return new File([JSON.stringify({app:LS,exported:n.toISOString(),exportedLocal:d+' '+t.replace('-',':'),data:S},null,1)],'big-boxy-cleanup-backup-'+d+'_'+t+'.json',{type:'application/json'})}
+function bkFile(){const n=new Date(),d=iso(n),t=p2(n.getHours())+'-'+p2(n.getMinutes());return new File([JSON.stringify({app:LS,exported:n.toISOString(),exportedLocal:d+' '+t.replace('-',':'),data:S},null,1)],'big-tidy-home-backup-'+d+'_'+t+'.json',{type:'application/json'})}
 function exportData(){const f=bkFile(),u=URL.createObjectURL(f),a=document.createElement('a');a.href=u;a.download=f.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);markBk()}
-async function shareData(){const f=bkFile();try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Big Boxy Cleanup Backup'});markBk()}else{exportData();alert('Sharing files is not supported here, so the backup was downloaded instead.')}}catch(e){if(e&&e.name!=='AbortError')exportData()}}
+async function shareData(){const f=bkFile();try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:'Big Tidy Home Backup'});markBk()}else{exportData();alert('Sharing files is not supported here, so the backup was downloaded instead.')}}catch(e){if(e&&e.name!=='AbortError')exportData()}}
 function importFile(inp){const f=inp.files&&inp.files[0];if(!f)return;const r=new FileReader();
  r.onload=()=>{try{let j=JSON.parse(r.result);if(j&&j.data&&j.app)j=j.data;if(!j||typeof j.done!='object')throw 0;
   if(!confirm('Replace everything on this device with this backup? This can’t be undone.')){inp.value='';return}
@@ -358,7 +443,7 @@ function importFile(inp){const f=inp.files&&inp.files[0];if(!f)return;const r=ne
 // 6. EVENTS
 // =====================================================================
 document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const f=A[b.dataset.a];if(f){e.preventDefault();f(b.dataset,b)}});
-document.addEventListener('change',e=>{const el=e.target;if(el.dataset.c=='tick')tick(el);if(el.dataset.c=='importFile')importFile(el)});
+document.addEventListener('change',e=>{const el=e.target;if(el.dataset.c=='tick')tick(el);if(el.dataset.c=='rs')rsTick(el);if(el.dataset.c=='importFile')importFile(el)});
 
 // =====================================================================
 // 7. START
@@ -366,13 +451,13 @@ document.addEventListener('change',e=>{const el=e.target;if(el.dataset.c=='tick'
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}));
 // Ask the browser to keep this site's storage once there is data to keep (guard.js); a first visit only reads the status
 let KEPT=0;const keepStore=()=>{if(!KEPT&&window.Guard){KEPT=1;Guard.keep()}};
-if(window.Guard)Guard.version='0.2.1';
+if(window.Guard)Guard.version='0.3.0';
 load();try{if(localStorage.getItem(LS)!=null)keepStore();else window.Guard&&Guard.check()}catch(e){}R();
 // A new day brings a new piece, so redraw when the day changes or the app is reopened
 document.addEventListener('visibilitychange',()=>{if(!document.hidden){if(DAY!=tdy())MORE=0;R()}});
 setInterval(()=>{if(DAY!=tdy()){MORE=0;R()}},60000);
 // Sync across devices (sync.js)
-window.CloudSync&&CloudSync.init({app:'backroom-cleanup',name:'Big Boxy',key:LS,what:'your cleanup progress',version:()=>MIGRATIONS.length,btn:'',btn2:'g bd',
+window.CloudSync&&CloudSync.init({app:'backroom-cleanup',name:'Big Tidy',key:LS,what:'your tidying progress',version:()=>MIGRATIONS.length,btn:'',btn2:'g bd',
  card:b=>`<div class="card"><h2>Sync across devices</h2>${b}</div>`,
  apply:obj=>{if(!obj||typeof obj.done!='object')throw 0;S=obj;migrate();save();R()},render:()=>{if(VIEW=='more')R()}});
 </script></body></html>

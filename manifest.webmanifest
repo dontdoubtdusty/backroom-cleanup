@@ -1,7 +1,7 @@
 {
-  "name": "Big Boxy Cleanup",
-  "short_name": "Big Boxy",
-  "description": "One five-minute piece a day until the back room is done.",
+  "name": "Big Tidy Home",
+  "short_name": "Big Tidy",
+  "description": "Five-minute tidying pieces room by room, and a nightly bedroom reset.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

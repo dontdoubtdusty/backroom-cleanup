@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 (2026-12-20)
+- Big Boxy Cleanup is now Big Tidy Home, and it stays: no more deleting it when the back room is done.
+- Room switcher at the top: Back room and Bedroom, each with its own piece a day and its own list.
+- Bedroom: Tonight's reset, a five-item check before bed that clears itself each night; Homes and limits; 20 pieces (bed and floor, surfaces, chest drawers, closet).
+- A running timer stays with its room and shows again when you switch back, even on a day that's already done.
+- Older saves keep their progress.
+
 ## 0.2.1 (2026-12-20)
 - New home screen icon that matches the other Big apps: white ring and light wedges on teal.
 
