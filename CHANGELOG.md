@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.2 (2026-12-21)
+- A doubt box that is due to donate has its name in a darker orange in light mode, so it is easy to read.
+
+## 0.4.1 (2026-12-21)
+- Colors follow the Big apps color rules: buttons, the room tab and the Today card are flat violet with full-white words, and one two-tone focus ring shows on every background.
+
 ## 0.4.0 (2026-12-20)
 - Big Tidy Home is violet now, its own color in the Big apps rainbow: logo, wordmark, buttons, background and the home screen icon.
 - Ticked boxes are graphite, the same "done" color in every Big app.
