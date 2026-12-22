@@ -70,6 +70,7 @@ ul.rules{margin:0 0 6px;padding-left:20px}ul.rules li{margin:5px 0}
 .db>div{flex:1;min-width:0}.db b{display:block}.db.due{border-color:var(--wn)}.db.due b{color:var(--wnt)}   /* warn text tone: the amber itself is 3.5:1 on white */
 .db button{flex:none}
 .rooms{margin:0}.rooms button{font-size:15px}
+.rooms button{display:flex;flex-direction:column;align-items:center;gap:5px}.fb{display:block;width:70%;height:5px;border-radius:99px;background:color-mix(in srgb,currentColor 25%,transparent);overflow:hidden}.fb>i{display:block;height:100%;border-radius:99px;background:currentColor}
 .rs-all{color:var(--brand);font-weight:800}
 
 /* ===== Inputs & buttons ===== */
@@ -102,8 +103,9 @@ button.bd{border:1px solid var(--bd);color:var(--tx)}
 
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style></head>
-<body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#7b2ff0"/><circle cx="16" cy="16" r="12.2" fill="#efe4ff"/><circle cx="16" cy="16" r="10.6" fill="#a66bff"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#efe4ff" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#efe4ff"/></svg><span><span class="jz">Big Tidy</span> Home <span class="ver">v0.4.2</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header>
+<body><header class="top"><span class="tt"><svg class="logo" viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#7b2ff0"/><circle cx="16" cy="16" r="12.2" fill="#efe4ff"/><circle cx="16" cy="16" r="10.6" fill="#a66bff"/><path d="M16 6v20M6 16h20M8.6 8.6l14.8 14.8M23.4 8.6 8.6 23.4" stroke="#efe4ff" stroke-width="1.7" stroke-linecap="round"/><circle cx="16" cy="16" r="2.2" fill="#efe4ff"/></svg><span><span class="jz">Big Tidy</span> Home <span class="ver">v0.6.0</span></span></span><button id="gear" class="gear" aria-label="Settings" data-a="gear"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button></header>
 <main id="app"></main><div id="toast" role="status" aria-live="polite"></div>
+<script>/* Shows the start screen as it looked last time at once, before the app's code has loaded (saved by Guard.snap); the app's first draw replaces it */(function(){try{var q=JSON.parse(localStorage.getItem('boxy-v1-snap')),d=document.documentElement,v=document.querySelector('.ver');if(q&&v&&q.v==v.textContent){if(q.t)d.dataset.theme=q.t;if(q.s)d.setAttribute('style',q.s);document.body.className=q.b||'';for(var i in q.h){var n=document.getElementById(i);if(n)n.innerHTML=q.h[i]}}}catch(e){}})()</script>
 <script src="guard.js"></script>
 <script src="feedback.js"></script>
 <script src="sync.js"></script>
@@ -347,8 +349,10 @@ function vRules(){
  <ul class="rules"><li>Touch each thing once.</li><li>No answer in 10 seconds: doubt box.</li><li>Donate and e-waste bags wait at the out spot for Saturday’s out run.</li><li>Sell items get 2 weeks; unsold ones are donated.</li></ul>
  ${RULES.map(([h,l])=>`<span class="sec" style="margin-top:10px">${h}</span><ul class="rules">${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`).join('')}</details></div>`}
 
-// The room switcher: the back room and the bedroom, one on screen at a time
-function vRooms(){return `<div class="seg rooms" role="group" aria-label="Room">${ROOMS.map(r=>`<button class="${ROOM().id==r.id?'on':''}" data-a="room" data-v="${r.id}" aria-pressed="${ROOM().id==r.id}">${esc(r.n)}</button>`).join('')}</div>`}
+// The room switcher: the back room and the bedroom, one on screen at a time. Under each name, a freshness bar: how many
+// of that room's pieces are done (the same count as All pieces), drawn in the button's own text color.
+function vRooms(){return `<div class="seg rooms" role="group" aria-label="Room">${ROOMS.map(r=>{const n=doneCount(r),of=r.P.length;
+ return `<button class="${ROOM().id==r.id?'on':''}" data-a="room" data-v="${r.id}" aria-pressed="${ROOM().id==r.id}" aria-label="${esc(r.n)}, ${n} of ${of} pieces done">${esc(r.n)}<span class="fb" aria-hidden="true"><i style="width:${of?Math.round(n/of*100):0}%"></i></span></button>`}).join('')}</div>`}
 
 // Tonight's reset (bedroom): a short list to check against before bed; the ticks clear themselves the next night
 function vReset(){const T=rsTicks(),all=rsDone();
@@ -387,7 +391,9 @@ function R(){const de=document.documentElement;de.dataset.theme=themeOf(S.set.th
  const app=document.getElementById('app'),shut=[...app.querySelectorAll('details')].map(d=>d.open);
  app.innerHTML=VIEW=='more'?vMore():vHome();
  if(VIEW=='home'&&shut.length)app.querySelectorAll('details').forEach((d,i)=>{if(i<shut.length)d.open=shut[i]});
- document.getElementById('gear').classList.toggle('on',VIEW=='more');clockTimer()}
+ document.getElementById('gear').classList.toggle('on',VIEW=='more');clockTimer();
+ // Snapshot of Home, shown at once on the next open (guard.js); not while the 5-minute clock runs (its time would be stale)
+ window.Guard&&Guard.snap&&Guard.snap(LS,['app'],()=>VIEW=='home'&&!S.tm)}
 const DARK=matchMedia('(prefers-color-scheme: dark)');DARK.addEventListener?.('change',()=>S.set.theme=='system'&&R());
 // Day/Night theme: dark from 6pm to 6am, light the rest of the day. A timer flips it on the hour while the app is open.
 const isNight=()=>{const h=new Date().getHours();return h>=18||h<6};

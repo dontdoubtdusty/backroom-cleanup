@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0 (2026-12-21)
+- Opens faster on a weak signal: if the internet hasn't answered within 1.5 seconds, the app opens from the copy saved on your phone (it used to wait as long as the signal took). A newer version still shows up the next time it loads.
+- Opens to your last screen at once: the app shows how its start screen looked last time while it loads, then the real one replaces it. On a weak signal Big Minty's screen filled in at 1.6 seconds instead of 3.1.
+
+## 0.5.0 (2026-12-21)
+- Each room button at the top now has a **freshness bar**: how many of that room's pieces are done, so you can see both rooms at a glance.
+
 ## 0.4.2 (2026-12-21)
 - A doubt box that is due to donate has its name in a darker orange in light mode, so it is easy to read.
 
